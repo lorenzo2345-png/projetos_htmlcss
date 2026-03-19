@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UtF-8">
+    <meta name="viewport" content="width=device-widht,initial-scale=1.0">
+    <meta name ="description" content = "Esta e uam pagina de Calculadora">
+    <meta name="keywords"content="metatags,SEO, acessibilidade, macanismos de busca,html">
+    <meta name = "authot"content = "Lorenzo Andrade">
+    <meta name ="language"content="pt-br">
+    <meta http-equiv="refresh"content = "5; URl=hhtps://sp.senac.br">
+    <link rel="icon" href="puzzle.png" type="image/x-icon">
+    <title> Calculadora </title>
+    <style>
+        body {
+            background-color: #43a8af;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        table {
+
+            margin: auto;
+            background-color: #B22222;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 95%;
+            height: 40px;
+            font-size: 20px;
+            text-align: right;
+            margin-bottom: 10px;
+            background-color: #FFCCCC;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 60px;
+            height: 60px;
+            font-size: 18px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+        #botaovirgula{
+            background-color: aqua;
+            
+        }
+        #botaoigual{
+            background-color: aqua;
+        }
+    </style>
+</head>
+ <tbody>
+
+    <header>
+        <h1>Calculadora</h1>
+        <h2>Senac Taboao</h2>
+        </header>
+        <main>
+            <figure>
+                <table >
+                    <thead>
+                        <th colspan="4">
+
+                            <input type="text" class="botao" id="calculoid">
+                        </th>
+                    </thead>
+                  
+                        <tr>
+                           <td> <button class="botao" id ="botaoc">C</button></td>
+                            <td><button class="botao" id ="botaoMenor"><</button></td>
+                            <td><button class="botao" id="botaobarra">/</button></td>
+                            <td><button class="botao" id="botaoasterisco">*</button></td>
+
+                        </tr>
+                        <td> <button class="botao" id ="botaoSete">7</button></td>
+                            <td><button class="botao" id ="botaoOito">8</button></td>
+                            <td><button class="botao" id="botaoNove">9</button></td>
+                            <td><button class="botao" id="botaoMenos">-</button></td>
+                        <tr>
+                           <td> <button class="botao" id ="botaoQuatro">4</button></td>
+                            <td><button class="botao" id ="botaoCinco">5</button></td>
+                            <td><button class="botao" id="botaoSeis">6</button></td>
+                            <td><button class="botao" id="botaoMais">+</button></td>
+                        </tr>
+                        <tr>
+                            <td ><button class="botao" id = "botaoUm">1</button></td>
+                              <td ><button class="botao" id = "botaoDois">2</button></td> 
+                               <td><button class="botao" id = "botaoTres">3</button></td> 
+                               <td rowspan="2" ><button class="botao" id="botaoigual" >=</button></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" ><button class="botao" id = "botaoZero">0</button></td>
+                              <td ><button class="botao" id = "botaovirgula">,</button></td> 
+                               
+                        </tr>
+                   
+
+                </table>
+            </figure>
+        </main>
+
+        <footer>
+
+        </footer>
+   </tbody>
